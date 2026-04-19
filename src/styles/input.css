@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+body {
+  background-color: var(--color-purple-v1);
+}
+
+@theme {
+  /* Fuentes */
+  --font-saira-stencil: "Saira Stencil";
+
+  /* Colores */
+  --color-purple-v1: #352f5b;
+  --color-purple-v2: #2a2649;
+  --color-purple-v3: #423a6f;
+}
+
+@font-face {
+  font-family: "Saira Stencil";
+  src: url("../assets/fonts/SairaStencil-Regular.ttf") format("truetype");
+}
